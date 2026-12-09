@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Naman Furniture And Electronics | Jarwal Road</title>
+<meta name="description" content="Naman Furniture And Electronics, Jarwal Road. Sofa, bed, almirah, chairs, charpai, mattress, blanket, pillow and home electronics. Order on WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#13233f;--navy2:#0d1930;--amber:#d98324;--amber2:#b96a16;--cream:#fdf8f2;--card:#fff;--line:#e8dfd2;--mute:#6d7384;--ink:#1b2234}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+h1,h2,h3,.lg{font-family:Fraunces,Georgia,serif;line-height:1.14}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.w{max-width:1160px;margin:0 auto;padding:0 18px}
+.bar{background:var(--navy);color:#f6e6d0;font-size:12.5px;text-align:center;padding:8px 14px}
+.bar b{color:#f0b35e}
+header{position:sticky;top:0;z-index:30;background:rgba(253,248,242,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.mk{width:38px;height:38px;border-radius:11px;background:var(--navy);display:grid;place-items:center;flex:none}
+.mk span{font-family:Fraunces;color:var(--amber);font-weight:700;font-size:20px}
+.bn{font-family:Fraunces;font-weight:700;font-size:18px;line-height:1.1;white-space:nowrap}
+.bn small{display:block;font-family:'Plus Jakarta Sans';font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--amber2);font-weight:600;margin-top:2px}
+nav ul{display:flex;gap:22px;list-style:none;align-items:center;font-size:14.5px;font-weight:500}
+nav a:hover{color:var(--amber2)}
+.ico{display:flex;align-items:center;gap:8px}
+.btn{display:inline-block;background:var(--amber);color:#fff;font-weight:700;font-size:14.5px;padding:12px 22px;border-radius:8px;border:0;cursor:pointer;transition:.18s;font-family:inherit}
+.btn:hover{background:var(--amber2)}
+.btn.o{background:transparent;color:var(--navy);border:1.6px solid var(--navy)}
+.btn.o:hover{background:var(--navy);color:#fff}
+.btn.sm{padding:9px 15px;font-size:13.5px}
+.cartb{position:relative;background:var(--navy);color:#fff;border:0;width:42px;height:42px;border-radius:11px;display:grid;place-items:center;cursor:pointer}
+.cartb svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:1.9}
+.cnt{position:absolute;top:-6px;right:-6px;background:var(--amber);color:#fff;font-size:11px;font-weight:700;min-width:20px;height:20px;border-radius:999px;display:grid;place-items:center;padding:0 5px}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:4px}
+.hero{padding:34px 0 44px}
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center}
+.pill{display:inline-block;background:#f6e3c9;color:var(--amber2);font-weight:700;font-size:12.5px;padding:6px 13px;border-radius:999px;margin-bottom:14px}
+.hero h1{font-size:clamp(32px,5vw,52px)}
+.hero h1 i{font-style:italic;color:var(--amber2)}
+.hero p{color:var(--mute);font-size:17px;margin:16px 0 22px;max-width:480px}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.pf{margin-top:20px;display:flex;gap:9px;flex-wrap:wrap;font-size:12.5px;color:var(--mute)}
+.pf span{background:#fff;border:1px solid var(--line);padding:6px 12px;border-radius:999px}
+.pf span:before{content:"\2713";color:var(--amber);font-weight:800;margin-right:5px}
+.hb{position:relative;border-radius:20px;overflow:hidden;min-height:330px;background:linear-gradient(140deg,#20344f,#13233f 60%,#0d1930);display:grid;place-items:center}
+.hb img{width:100%;height:370px;object-fit:cover}
+.hb .ill{padding:26px}
+.hb .ill svg{width:100%;max-width:330px;height:auto}
+.tag{position:absolute;left:12px;bottom:12px;background:#fff;border-radius:12px;padding:11px 15px;box-shadow:0 12px 28px rgba(19,35,63,.25)}
+.tag b{display:block;font-family:Fraunces;font-size:17px}
+.tag span{font-size:12px;color:var(--mute)}
+.strip{background:#f4ead9;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.strip .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:15px 18px;font-size:13.5px;color:var(--mute)}
+.strip b{color:var(--ink)}
+section{padding:60px 0}
+.hd{max-width:600px;margin-bottom:26px}
+.k{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--amber2);font-weight:700;margin-bottom:9px}
+.hd h2{font-size:clamp(26px,3.6vw,36px)}
+.hd p{color:var(--mute);margin-top:9px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:18px}
+.srch{flex:1;min-width:210px;position:relative}
+.srch input{width:100%;padding:13px 14px 13px 40px;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:15px;background:#fff;color:var(--ink)}
+.srch input:focus{outline:2px solid var(--amber);border-color:transparent}
+.srch svg{position:absolute;left:13px;top:13px;width:18px;height:18px;stroke:var(--mute);fill:none;stroke-width:2}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:22px}
+.chip{background:#fff;border:1px solid var(--line);color:var(--ink);font-size:13.5px;font-weight:600;padding:9px 16px;border-radius:999px;cursor:pointer;white-space:nowrap;font-family:inherit}
+.chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.p{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:.18s}
+.p:hover{box-shadow:0 12px 26px rgba(19,35,63,.1);transform:translateY(-3px)}
+.pi{height:150px;background:#f4ead9;display:grid;place-items:center;position:relative}
+.pi svg{width:88px;height:88px}
+.cat{position:absolute;top:9px;left:9px;background:rgba(19,35,63,.9);color:#fff;font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 9px;border-radius:999px}
+.pb{padding:14px;display:flex;flex-direction:column;flex:1}
+.p h3{font-size:15.5px;font-family:'Plus Jakarta Sans';font-weight:700;line-height:1.35}
+.p .d{font-size:12.5px;color:var(--mute);margin:4px 0 10px;flex:1}
+.pr{font-family:Fraunces;font-weight:700;font-size:19px;color:var(--navy);margin-bottom:10px}
+.pr s{font-size:12px;color:var(--mute);font-weight:400;font-family:'Plus Jakarta Sans';margin-left:6px}
+.add{width:100%;background:var(--navy);color:#fff;border:0;padding:10px;border-radius:8px;font-weight:700;font-size:13.5px;cursor:pointer;font-family:inherit;transition:.15s}
+.add:hover{background:var(--amber)}
+.none{text-align:center;color:var(--mute);padding:40px 0;display:none}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.c{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px}
+.c .ic{width:44px;height:44px;border-radius:11px;background:#f6e3c9;display:grid;place-items:center;margin-bottom:14px}
+.c .ic svg{width:22px;height:22px;stroke:var(--amber2);fill:none;stroke-width:1.9;stroke-linecap:round}
+.c h3{font-size:18px;margin-bottom:6px}
+.c p{color:var(--mute);font-size:14.5px}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+.hrs{list-style:none;margin:14px 0 20px}
+.hrs li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.hrs li span{color:var(--mute)}
+.ad{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px}
+.ad h3{font-size:19px;margin-bottom:10px}
+.ad p{color:var(--mute);font-size:15px;margin-bottom:14px}
+.ad b{color:var(--ink)}
+.band{background:var(--navy);border-radius:22px;padding:48px 26px;text-align:center;color:#fff}
+.band h2{color:#fff;font-size:clamp(25px,3.8vw,36px)}
+.band p{color:#b9c3d8;margin:12px auto 22px;max-width:480px}
+.drawer{position:fixed;inset:0;z-index:50;display:none}
+.drawer.on{display:block}
+.ov{position:absolute;inset:0;background:rgba(10,16,28,.55)}
+.dr{position:absolute;right:0;top:0;bottom:0;width:380px;max-width:92vw;background:var(--cream);display:flex;flex-direction:column;box-shadow:-10px 0 40px rgba(0,0,0,.25)}
+.dh{padding:18px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.dh h3{font-size:20px}
+.x{background:none;border:0;font-size:26px;line-height:1;cursor:pointer;color:var(--mute)}
+.items{flex:1;overflow-y:auto;padding:14px 18px}
+.it{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.it .nm{flex:1;min-width:0}
+.it .nm b{display:block;font-size:14px;font-weight:700}
+.it .nm span{font-size:12.5px;color:var(--mute)}
+.qty{display:flex;align-items:center;gap:7px}
+.qty button{width:27px;height:27px;border-radius:7px;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:16px;line-height:1;color:var(--navy);font-family:inherit}
+.qty b{min-width:18px;text-align:center;font-size:14px}
+.rm{background:none;border:0;color:#b33;font-size:12px;cursor:pointer;padding:0;margin-top:3px;font-family:inherit}
+.df{padding:18px;border-top:1px solid var(--line);background:#fff}
+.tot{display:flex;justify-content:space-between;margin-bottom:6px;font-size:15px}
+.tot b{font-family:Fraunces;font-size:21px}
+.dn{font-size:12px;color:var(--mute);margin-bottom:12px}
+.wa{width:100%;background:#25d366;color:#fff;border:0;padding:14px;border-radius:10px;font-weight:700;font-size:15px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:9px;font-family:inherit}
+.wa svg{width:20px;height:20px;fill:#fff}
+.empty{text-align:center;color:var(--mute);padding:50px 14px;font-size:14.5px}
+.fab{position:fixed;right:16px;bottom:16px;z-index:40;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 24px rgba(37,211,102,.4)}
+.fab svg{width:29px;height:29px;fill:#fff}
+footer{background:var(--navy2);color:#9fabc2;padding:46px 0 22px;font-size:14px}
+.fg{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:28px}
+footer h4{font-family:Fraunces;color:#fff;font-size:17px;margin-bottom:12px}
+footer li{list-style:none;margin-bottom:8px}
+footer a:hover{color:var(--amber)}
+.cp{border-top:1px solid #243css;border-top:1px solid #24314d;margin-top:30px;padding-top:17px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:12.5px}
+.cp a{color:var(--amber)}
+@media(max-width:980px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:860px){
+.burger{display:block}
+nav ul{display:none;position:absolute;top:66px;left:0;right:0;flex-direction:column;align-items:flex-start;gap:15px;background:var(--cream);padding:18px;border-bottom:1px solid var(--line)}
+nav ul.open{display:flex}
+.hero{padding:22px 0 32px}
+.hero .w,.visit,.g3{grid-template-columns:1fr;gap:20px}
+.hero p{font-size:15.5px;margin:12px 0 16px}
+.hb img{height:200px}
+.hb{min-height:0}
+.grid{grid-template-columns:repeat(2,1fr);gap:12px}
+.pi{height:124px}.pi svg{width:72px;height:72px}
+.fg{grid-template-columns:1fr 1fr}
+section{padding:46px 0}
+}
+@media(max-width:420px){.bn{font-size:16px}.pf{font-size:12px}}
+</style>
+</head>
+<body>
+<div class="bar">Jarwal Road &nbsp;&bull;&nbsp; <b>Free home delivery</b> nearby &nbsp;&bull;&nbsp; EMI available on electronics</div>
+
+<header><div class="w nav">
+<a href="#top" class="brand">
+<span class="mk"><span>N</span></span>
+<span class="bn">Naman<small>Furniture &amp; Electronics</small></span>
+</a>
+<div class="ico">
+<nav>
+<button class="burger" aria-label="Menu" onclick="document.getElementById('m').classList.toggle('open')">
+<svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="#13233f" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+</button>
+<ul id="m" onclick="this.classList.remove('open')">
+<li><a href="#shop">Products</a></li>
+<li><a href="#why">Why us</a></li>
+<li><a href="#visit">Visit shop</a></li>
+<li><a class="btn sm" href="#shop">Order now</a></li>
+</ul>
+</nav>
+<button class="cartb" onclick="openCart()" aria-label="Cart">
+<svg viewBox="0 0 24 24"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.5a2 2 0 0 0 2-1.6L20.5 8H6"/><circle cx="10" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/></svg>
+<span class="cnt" id="cnt" style="display:none">0</span>
+</button>
+</div>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="w">
+<div>
+<span class="pill">Furniture + Electronics, ek hi dukaan</span>
+<h1>Ghar ka saara saaman, <i>ek jagah.</i></h1>
+<p>Sofa, bed, almirah, kursi, charpai, gadde, kambal aur TV, fridge, pankha. Pasand ka saaman select kijiye aur seedha WhatsApp par order bhej dijiye.</p>
+<div class="cta">
+<a class="btn" href="#shop">Saaman dekhiye</a>
+<a class="btn o" href="tel:+919000000000">Call karein</a>
+</div>
+<div class="pf"><span>Free delivery nearby</span><span>EMI on electronics</span><span>Cash or UPI</span></div>
+</div>
+<div class="hb">
+<img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1600&q=80" alt="Sofa set in a living room" onerror="this.remove();document.getElementById('hill').style.display='block'">
+<div class="ill" id="hill" style="display:none">
+<svg viewBox="0 0 320 200" fill="none">
+<rect x="18" y="90" width="284" height="66" rx="12" fill="#d98324"/>
+<rect x="30" y="56" width="80" height="48" rx="11" fill="#f0b35e"/>
+<rect x="120" y="56" width="80" height="48" rx="11" fill="#f0b35e"/>
+<rect x="210" y="56" width="80" height="48" rx="11" fill="#f0b35e"/>
+<rect x="8" y="76" width="22" height="80" rx="10" fill="#b96a16"/>
+<rect x="290" y="76" width="22" height="80" rx="10" fill="#b96a16"/>
+<rect x="46" y="156" width="14" height="20" rx="5" fill="#8a4e0f"/>
+<rect x="260" y="156" width="14" height="20" rx="5" fill="#8a4e0f"/>
+</svg>
+</div>
+<div class="tag"><b>Jarwal Road</b><span>Open 7 days a week</span></div>
+</div>
+</div></div>
+
+<div class="strip"><div class="w">
+<span><b>Free delivery</b> aas paas ke gaon tak</span>
+<span><b>EMI</b> on TV, fridge, washing machine</span>
+<span><b>Cash, UPI</b> dono chalte hain</span>
+<span><b>Repair &amp; service</b> support</span>
+</div></div>
+
+<section id="shop"><div class="w">
+<div class="hd">
+<div class="k">Our products</div>
+<h2>Kya kya milta hai humare yahan</h2>
+<p>Saaman select karke cart me daaliye, phir WhatsApp par poori list ek saath bhej dijiye. Prices sample hain, final rate shop par confirm hoga.</p>
+</div>
+
+<div class="tools">
+<div class="srch">
+<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.5-4.5"/></svg>
+<input id="q" type="search" placeholder="Saaman dhundhiye, jaise sofa, fridge, gadda..." oninput="render()">
+</div>
+</div>
+
+<div class="chips" id="chips"></div>
+<div class="grid" id="grid"></div>
+<div class="none" id="none">Is naam ka koi saaman nahi mila. Doosra naam try kijiye ya humein WhatsApp par poochhiye.</div>
+</div></section>
+
+<section id="why" style="background:#f4ead9"><div class="w">
+<div class="hd"><div class="k">Why us</div><h2>Log humse kyun lete hain</h2></div>
+<div class="g3">
+<div class="c"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 13h13V6H3zM16 9h3l2 4v4h-5z"/><circle cx="7" cy="18" r="1.6"/><circle cx="18" cy="18" r="1.6"/></svg></div><h3>Ghar tak free delivery</h3><p>Jarwal Road aur aas paas ke ilake me delivery ka koi charge nahi.</p></div>
+<div class="c"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg></div><h3>EMI aur UPI</h3><p>Electronics par EMI ki suvidha. Payment cash, UPI ya card se kar sakte hain.</p></div>
+<div class="c"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Pehle dekhiye, phir lijiye</h3><p>Shop par aakar saaman khud dekh sakte hain. Quality se santusht hone par hi lijiye.</p></div>
+</div>
+</div></section>
+
+<section id="visit"><div class="w">
+<div class="visit">
+<div>
+<div class="hd" style="margin-bottom:0"><div class="k">Visit us</div><h2>Dukaan ka pata aur samay</h2></div>
+<ul class="hrs">
+<li><span>Monday to Saturday</span><b>9:00 am &ndash; 8:30 pm</b></li>
+<li><span>Sunday</span><b>10:00 am &ndash; 7:00 pm</b></li>
+<li><span>Delivery</span><b>Same day, nearby areas</b></li>
+</ul>
+<a class="btn" href="https://wa.me/919000000000?text=Namaste%20Naman%20Furniture%2C%20mujhe%20saaman%20ke%20baare%20me%20poochhna%20hai" target="_blank" rel="noopener">WhatsApp par poochhiye</a>
+</div>
+<div class="ad">
+<h3>Naman Furniture And Electronics</h3>
+<p>Main Market, Jarwal Road<br>Dist. Bahraich, Uttar Pradesh</p>
+<p><b>Phone</b><br><a href="tel:+919000000000">+91 90000 00000</a></p>
+<p><b>WhatsApp</b><br><a href="https://wa.me/919000000000" target="_blank" rel="noopener">+91 90000 00000</a></p>
+<p style="margin-bottom:0"><b>Delivery</b><br>Jarwal Road aur aas paas ke gaon, free. Door ke liye charge alag se.</p>
+</div>
+</div>
+</div></section>
+
+<section style="padding-top:0"><div class="w"><div class="band">
+<h2>Saaman pasand aaya? Order bhej dijiye.</h2>
+<p>Cart me daal kar WhatsApp par bhejiye, ya seedha call karke rate poochh lijiye.</p>
+<div class="cta" style="justify-content:center">
+<a class="btn" href="https://wa.me/919000000000?text=Namaste%2C%20mujhe%20order%20karna%20hai" target="_blank" rel="noopener">WhatsApp par order</a>
+<a class="btn" href="tel:+919000000000" style="background:#fff;color:var(--navy)">Call +91 90000 00000</a>
+</div>
+</div></div></section>
+</main>
+
+<div class="drawer" id="drawer">
+<div class="ov" onclick="closeCart()"></div>
+<div class="dr">
+<div class="dh"><h3>Aapka order</h3><button class="x" onclick="closeCart()" aria-label="Close">&times;</button></div>
+<div class="items" id="items"></div>
+<div class="df">
+<div class="tot"><span>Total (approx)</span><b id="tot">&#8377;0</b></div>
+<div class="dn">Final rate aur delivery charge WhatsApp par confirm hoga.</div>
+<button class="wa" onclick="sendWA()">
+<svg viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.3-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.9-4.44 9.9-9.9S17.5 2 12.04 2zm5.1 13.7c-.2.58-1.19 1.11-1.67 1.18-.43.06-.97.09-1.56-.1-.36-.11-.82-.26-1.41-.52-2.48-1.07-4.11-3.57-4.23-3.74-.12-.16-1.01-1.34-1.01-2.56 0-1.22.63-1.82.86-2.07.23-.25.49-.31.66-.31h.48c.16.01.36-.05.56.43.2.5.7 1.72.76 1.84.06.12.1.26.02.43-.08.16-.13.27-.25.41-.12.14-.26.32-.37.43-.13.13-.25.26-.11.51.15.25.64 1.06 1.38 1.72.94.84 1.74 1.11 1.99 1.23.25.13.4.11.54-.06.15-.17.62-.73.79-.98.17-.25.33-.21.56-.13.22.09 1.44.69 1.69.81.25.12.41.18.47.28.07.11.07.6-.14 1.18z"/></svg>
+Order WhatsApp par bhejein
+</button>
+</div>
+</div>
+</div>
+
+<a class="fab" href="https://wa.me/919000000000?text=Namaste%20Naman%20Furniture%2C%20mujhe%20saaman%20ke%20baare%20me%20poochhna%20hai" target="_blank" rel="noopener" aria-label="WhatsApp">
+<svg viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.3-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.9-4.44 9.9-9.9S17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.39c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.17.25-.64.81-.79.98-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>
+</a>
+
+<footer><div class="w">
+<div class="fg">
+<div>
+<d
