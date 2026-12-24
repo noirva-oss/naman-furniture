@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Naman Furniture And Electronics | Jarwal Road, Bahraich</title>
+<meta name="description" content="Naman Furniture And Electronics, Toofaani Chauraha, Jarwal Road, Bahraich. Sofa, bed, almirah, chair, charpai, gadda, kambal, baksa aur home electronics. WhatsApp par order kijiye.">
+<meta name="theme-color" content="#13233f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,600;1,9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* FOR      ghar ka saaman lene wale customer aur dukaandaar — saaman dekh kar seedha WhatsApp par order
+   IDEA     dukaan ka catalogue: rate range wale cards, aur ek hi jagah se poori list bhejna
+   PICTURE  hero me sofa set ki badi photo, uske neeche saaman ka grid
+   COLOUR   cream ground, navy ink, amber accent, WhatsApp green sirf order ke liye
+   LAYOUT   1080px: hero 2 column, grid 4 column · 390px: sab ek column, grid 2 column */
+
+*{box-sizing:border-box;min-width:0}
+:root{
+  --navy:#13233f;--navy2:#0d1930;--amber:#d98324;--amber2:#b96a16;
+  --cream:#f9f6f1;--card:#fff;--line:#e8dfd2;--mute:#6d7384;--ink:#1b2234;
+  --r:14px;--wa:#25d366;
+}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--cream);color:var(--ink);line-height:1.6;
+  font-family:"Plus Jakarta Sans",ui-sans-serif,system-ui,sans-serif;
+  font-size:16px;
+}
+h1,h2,h3,h4{font-family:Fraunces,Georgia,serif;line-height:1.1;letter-spacing:-0.015em;margin:0}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button{font-family:inherit}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 20px}
+:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+
+/* top bar */
+.bar{background:var(--navy);color:#f6e6d0;font-size:12px;font-weight:500;text-align:center;padding:8px 16px;letter-spacing:.01em}
+.bar i{color:var(--amber);font-style:normal;margin:0 6px}
+
+/* header */
+header{position:sticky;top:0;z-index:40;background:rgba(249,246,241,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(232,223,210,.8)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.mark{width:40px;height:40px;flex:none;border-radius:11px;background:var(--navy);display:grid;place-items:center}
+.mark span{font-family:Fraunces;font-weight:700;font-size:21px;color:var(--amber);line-height:1}
+.bn{display:block;font-family:Fraunces;font-weight:700;font-size:18px;line-height:1.1;color:var(--navy)}
+.bs{display:block;font-size:9.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--amber2)}
+.links{display:flex;align-items:center;gap:30px}
+.links a{font-size:14.5px;font-weight:500;color:rgba(27,34,52,.78)}
+.links a:hover{color:var(--amber2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border:0;border-radius:9px;font-size:14px;font-weight:600;cursor:pointer;transition:background .18s,color .18s}
+.btn.amber{background:var(--amber);color:#fff}
+.btn.amber:hover{background:var(--amber2)}
+.btn.navy{background:var(--navy);color:#fff}
+.btn.navy:hover{background:var(--amber)}
+.btn.ghost{background:transparent;color:var(--navy);border:1.5px solid var(--navy)}
+.btn.ghost:hover{background:var(--navy);color:#fff}
+.btn.white{background:#fff;color:var(--navy)}
+.btn.white:hover{background:#f4ead9}
+.hactions{display:flex;align-items:center;gap:8px}
+.cartb{position:relative;width:44px;height:44px;border:0;border-radius:11px;background:var(--navy);color:#fff;display:grid;place-items:center;cursor:pointer}
+.cartb svg{width:19px;height:19px}
+.cnt{position:absolute;top:-6px;right:-6px;min-width:20px;height:20px;padding:0 5px;border-radius:999px;background:var(--amber);color:#fff;font-size:11px;font-weight:700;display:none;place-items:center}
+.cnt.on{display:grid}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:11px;background:transparent;color:var(--navy);cursor:pointer;place-items:center}
+.mnav{display:none;border-top:1px solid var(--line);padding:10px 0 14px}
+.mnav.on{display:block}
+.mnav a{display:block;padding:12px 4px;font-size:15px;font-weight:500;color:rgba(27,34,52,.85)}
+
+/* hero */
+.hero{padding:48px 0 56px}
+.hgrid{display:grid;grid-template-columns:1.02fr .98fr;gap:56px;align-items:center}
+.pill{display:inline-block;background:#f4ead9;color:var(--amber2);border:1px solid rgba(217,131,36,.2);border-radius:999px;padding:6px 14px;font-size:11.5px;font-weight:700}
+h1{font-size:clamp(2.1rem,5.2vw,3.5rem);margin:20px 0 0;color:var(--navy)}
+h1 em{font-style:italic;color:var(--amber2)}
+.lead{margin:16px 0 0;max-width:30rem;font-size:16.5px;color:var(--mute)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.pts{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.pts span{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font-size:12px;font-weight:500;color:rgba(27,34,52,.7)}
+.pts span b{color:var(--amber);font-weight:800}
+.hphoto{position:relative}
+.hphoto img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:26px;box-shadow:0 30px 60px -40px rgba(19,35,63,.7)}
+.htag{position:absolute;left:16px;bottom:16px;background:rgba(255,255,255,.96);border-radius:12px;padding:10px 16px;box-shadow:0 14px 30px -14px rgba(19,35,63,.6)}
+.htag b{display:block;font-family:Fraunces;font-size:15px;color:var(--navy)}
+.htag span{font-size:11.5px;color:var(--mute)}
+
+/* strip */
+.strip{background:#f4ead9;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.strip .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;padding-top:15px;padding-bottom:15px}
+.strip span{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:500;color:rgba(27,34,52,.72)}
+.strip b{color:var(--amber);font-weight:800}
+
+/* section heads */
+section{padding:64px 0}
+.kicker{font-family:"Plus Jakarta Sans";font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--amber2);margin:0 0 10px}
+h2{font-size:clamp(1.65rem,3.4vw,2.4rem);color:var(--navy)}
+.sub{margin:12px 0 0;font-size:15px;color:var(--mute);max-width:36rem}
+
+/* products */
+.tools{margin-top:26px}
+.srch{position:relative;max-width:420px}
+.srch input{width:100%;height:48px;border:1px solid var(--line);border-radius:12px;background:#fff;padding:0 16px 0 44px;font-size:16px;color:var(--ink)}
+.srch input::placeholder{color:#9aa0ad}
+.srch input:focus{outline:none;border-color:transparent;box-shadow:0 0 0 2px var(--amber)}
+.srch svg{position:absolute;left:14px;top:15px;width:18px;height:18px;stroke:var(--mute);fill:none;stroke-width:2}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:16px 0 8px;margin:0 -20px;padding-left:20px;padding-right:20px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:#fff;color:rgba(27,34,52,.8);font-size:13px;font-weight:600;cursor:pointer}
+.chip.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:18px}
+.card{display:flex;flex-direction:column;overflow:hidden;border:1px solid rgba(232,223,210,.9);border-radius:16px;background:#fff;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-4px);box-shadow:0 22px 44px -30px rgba(19,35,63,.55)}
+.card figure{position:relative;margin:0;background:#f4ead9}
+.card figure img{width:100%;aspect-ratio:3/2;object-fit:cover;transition:transform .5s}
+.card:hover figure img{transform:scale(1.04)}
+.card .cat{position:absolute;left:10px;top:10px;background:rgba(19,35,63,.9);color:#fff;font-size:9.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:999px}
+.card .body{display:flex;flex-direction:column;flex:1;padding:14px}
+.card h3{font-family:"Plus Jakarta Sans";font-size:15px;font-weight:600;line-height:1.35;color:var(--navy)}
+.card .d{margin:5px 0 10px;font-size:12.5px;line-height:1.5;color:var(--mute);flex:1}
+.card .pr{font-family:Fraunces;font-size:17px;font-weight:700;color:var(--navy);white-space:nowrap;margin-bottom:12px}
+.card .add{min-height:40px;border:0;border-radius:9px;background:var(--navy);color:#fff;font-size:13px;font-weight:600;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:6px}
+.card .add:hover{background:var(--amber)}
+.none{display:none;margin-top:22px;border:1px dashed var(--line);border-radius:16px;background:rgba(255,255,255,.6);padding:48px 20px;text-align:center}
+.none.on{display:block}
+.none p{margin:0 0 16px;font-size:14.5px;color:var(--mute)}
+
+/* why */
+.why{background:#f4ead9;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cards3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
+.c3{background:#fff;border:1px solid rgba(232,223,210,.9);border-radius:16px;padding:24px}
+.c3 .ic{width:44px;height:44px;border-radius:11px;background:#f4ead9;display:grid;place-items:center;margin-bottom:16px;color:var(--amber2)}
+.c3 h3{font-size:17px;color:var(--navy)}
+.c3 p{margin:6px 0 0;font-size:14px;line-height:1.6;color:var(--mute)}
+
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.hrs{list-style:none;margin:24px 0 0;padding:0}
+.hrs li{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid rgba(232,223,210,.9);padding:14px 0;font-size:15px}
+.hrs li span{color:var(--mute)}
+.hrs li b{color:var(--navy);text-align:right}
+.addr{background:#fff;border:1px solid rgba(232,223,210,.9);border-radius:16px;padding:26px}
+.addr h3{font-size:19px;color:var(--navy)}
+.addr .row{margin-top:18px;padding-top:18px;border-top:1px solid rgba(232,223,210,.9)}
+.addr .row:first-of-type{border-top:0;padding-top:0}
+.addr .lbl{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin:0}
+.addr .val{margin:4px 0 0;font-size:15px;line-height:1.6;color:var(--mute)}
+.addr a.val{display:inline-block;font-weight:600;color:var(--navy)}
+.addr a.val:hover{color:var(--amber2)}
+
+/* band */
+.band{background:var(--navy2);border-radius:26px;padding:48px 28px;text-align:center}
+.band h2{color:#fff;max-width:36rem;margin:0 auto}
+.band p{color:#b9c3d8;max-width:30rem;margin:12px auto 0;font-size:15px}
+.band .cta{justify-content:center;margin-top:26px}
+
+/* footer */
+footer{background:var(--navy2);color:#9fabc2;padding:48px 0 24px;font-size:13.5px}
+.fgrid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:40px}
+footer h4{color:#fff;font-size:15px;margin-bottom:12px}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:8px}
+footer a:hover{color:var(--amber)}
+.fbot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;border-top:1px solid rgba(255,255,255,.1);margin-top:36px;padding-top:18px;font-size:12px}
+
+/* drawer */
+.drawer{position:fixed;inset:0;z-index:60;display:none}
+.drawer.on{display:block}
+.ov{position:absolute;inset:0;background:rgba(10,16,28,.55);backdrop-filter:blur(2px);border:0;width:100%;cursor:default}
+.panel{position:absolute;right:0;top:0;bottom:0;width:100%;max-width:400px;background:var(--cream);display:flex;flex-direction:column;box-shadow:-20px 0 60px rgba(0,0,0,.25);transform:translateX(100%);transition:transform .3s ease}
+.drawer.on .panel{transform:none}
+.dhead{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;border-bottom:1px solid var(--line)}
+.dhead h2{font-size:19px}
+.dclose{width:36px;height:36px;border:0;border-radius:9px;background:transparent;color:var(--mute);font-size:24px;line-height:1;cursor:pointer}
+.dclose:hover{background:#f4ead9;color:var(--navy)}
+.items{flex:1;overflow-y:auto;padding:0 20px}
+.it{display:flex;gap:12px;padding:16px 0;border-bottom:1px solid rgba(232,223,210,.9)}
+.it img{width:48px;height:48px;flex:none;border-radius:9px;object-fit:cover;background:#f4ead9}
+.it .nm{flex:1;min-width:0}
+.it .nm b{display:block;font-size:13.5px;line-height:1.35;color:var(--navy)}
+.it .nm span{display:block;margin-top:2px;font-size:12px;color:var(--mute)}
+.it .rm{margin-top:4px;border:0;background:none;padding:0;color:#b3392f;font-size:11.5px;cursor:pointer}
+.qty{display:flex;align-items:center;gap:4px;height:32px;flex:none;border:1px solid var(--line);border-radius:9px;background:#fff;padding:0 4px}
+.qty button{width:24px;height:24px;border:0;border-radius:6px;background:transparent;color:var(--navy);font-size:15px;line-height:1;cursor:pointer}
+.qty button:hover{background:#f4ead9}
+.qty b{min-width:18px;text-align:center;font-size:13px;color:var(--navy)}
+.empty{text-align:center;color:var(--mute);padding:64px 12px;font-size:14.5px}
+.dfoot{border-top:1px solid var(--line);background:#fff;padding:16px 20px}
+.tot{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.tot span{font-size:13px;color:var(--mute)}
+.tot b{font-family:Fraunces;font-size:20px;color:var(--navy);white-space:nowrap}
+.dfoot .note{margin:4px 0 12px;font-size:11.5px;line-height:1.6;color:var(--mute)}
+.wa{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border-radius:10px;background:var(--wa);color:#fff;font-size:14.5px;font-weight:600}
+.wa:hover{background:#1fa855}
+.wa.off{background:rgba(37,211,102,.4);pointer-events:none}
+.fab{position:fixed;right:18px;bottom:18px;z-index:50;width:56px;height:56px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 12px 28px -8px rgba(37,211,102,.7);transition:transform .2s}
+.fab:hover{transform:scale(1.05)}
+.fab svg{width:27px;height:27px;fill:#fff}
+
+@media(max-width:960px){
+  .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .hgrid{gap:36px}
+}
+@media(max-width:860px){
+  .links,.hactions .call{display:none}
+  .burger{display:grid}
+  .hgrid,.visit,.cards3{grid-template-columns:1fr}
+  .visit{gap:28px}
+  .fgrid{grid-template-columns:1fr 1fr;gap:28px}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .hero{padding:28px 0 36px}
+  section{padding:48px 0}
+  .lead{font-size:15.5px}
+  .card .pr{font-size:15px}
+  .hrs li{font-size:14px}
+}
+@media(max-width:420px){
+  .bn{font-size:16px}
+  .bar{font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<div class="bar">Jarwal Road <i>•</i> Free home delivery nearby <i>•</i> EMI on electronics</div>
+
+<header>
+  <div class="wrap">
+    <div class="nav">
+      <a href="#top" class="brand">
+        <span class="mark"><span>N</span></span>
+        <span>
+          <span class="bn">Naman</span>
+          <span class="bs">Furniture &amp; Electronics</span>
+        </span>
+      </a>
+
+      <nav class="links">
+        <a href="#shop">Products</a>
+        <a href="#why">Why us</a>
+        <a href="#visit">Visit shop</a>
+        <a class="btn amber" href="#shop">Order now</a>
+      </nav>
+
+      <div class="hactions">
+        <a class="btn ghost call" href="tel:+919696670177">Call</a>
+        <button class="cartb" type="button" onclick="openCart()" aria-label="Cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cnt" id="cnt">0</span>
+        </button>
+        <button class="burger" type="button" onclick="toggleMenu()" aria-label="Menu" aria-expanded="false" id="burger">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mnav" id="mnav">
+      <a href="#shop" onclick="toggleMenu()">Products</a>
+      <a href="#why" onclick="toggleMenu()">Why us</a>
+      <a href="#visit" onclick="toggleMenu()">Visit shop</a>
+      <a href="https://wa.me/919696670177?text=Namaste%20Naman%20Furniture%2C%20mujhe%20saaman%20ke%20baare%20me%20poochhna%20hai" target="_blank" rel="noopener">WhatsApp par poochhiye</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" style="padding-top:36px">
+    <div class="wrap hgrid">
+      <div>
+        <span class="pill">Furniture + Electronics, ek hi dukaan</span>
+        <h1>Ghar ka saara saaman, <em>ek jagah.</em></h1>
+        <p class="lead">Sofa, bed, almirah, kursi, charpai, gadde, kambal, baksa aur TV, fridge, pankha. Pasand ka saaman select kijiye aur seedha WhatsApp par order bhej dijiye.</p>
+        <div class="cta">
+          <a class="btn navy" href="#shop">Saaman dekhiye →</a>
+          <a class="btn ghost" href="tel:+919696670177">Call karein</a>
+        </div>
+        <div class="pts">
+          <span><b>✓</b> Free delivery nearby</span>
+          <span><b>✓</b> EMI on electronics</span>
+          <span><b>✓</b> Cash or UPI</span>
+        </div>
+      </div>
+
+      <div class="hphoto">
+        <img src="https://media.base44.com/images/public/6b2d5aafa55c080e25372421/b5011b28721d070d911a7cd888dc72ad_generated_580e6b07.png" alt="Wooden sofa set with cream cushions in a warm sunlit living room" width="1200" height="900">
+        <div class="htag">
+          <b>Toofaani Chauraha</b>
+          <span>Jarwal Road, Bahraich · Open 7 days</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip">
+    <div class="wrap">
+      <span><b>✓</b> Free delivery aas paas</span>
+      <span><b>✓</b> EMI on electronics</span>
+      <span><b>✓</b> Same day delivery</span>
+      <span><b>✓</b> Repair &amp; service support</span>
+    </div>
+  </div>
+
+  <section id="shop" style="scroll-margin-top:80px">
+    <div class="wrap">
+      <p class="kicker">Our products</p>
+      <h2>Kya kya milta hai humare yahan</h2>
+      <p class="sub">Saaman select karke cart me daaliye, phir WhatsApp par poori list ek saath bhej dijiye. Rate range diye hain — final rate aur delivery WhatsApp par confirm ho jayega.</p>
+
+      <div class="tools">
+        <div class="srch">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.5-4.5"/></svg>
+          <input id="q" type="search" placeholder="Saaman dhundhiye, jaise sofa, fridge, gadda..." aria-label="Saaman dhundhiye" oninput="render()">
+        </div>
+      </div>
+
+      <div class="chips" id="chips"></div>
+      <div class="grid" id="grid"></div>
+
+      <div class="none" id="none">
+        <p>Is naam ka koi saaman nahi mila. Doosra naam try kijiye ya humein WhatsApp par poochhiye.</p>
+        <a class="btn navy" id="nonewa" href="#" target="_blank" rel="noopener">WhatsApp par poochhiye</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="why" class="why" style="scroll-margin-top:80px">
+    <div class="wrap">
+      <p class="kicker">Why us</p>
+      <h2>Log humse kyun lete hain</h2>
+      <div class="cards3">
+        <div class="c3">
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13h13V6H3zM16 9h3l2 4v4h-5z"/><circle cx="7" cy="18" r="1.6"/><circle cx="18" cy="18" r="1.6"/></svg></div>
+          <h3>Ghar tak free delivery</h3>
+          <p>Jarwal Road aur aas paas ke ilake me delivery ka koi charge nahi.</p>
+        </div>
+        <div class="c3">
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg></div>
+          <h3>EMI aur UPI</h3>
+          <p>Electronics par EMI ki suvidha. Payment cash, UPI ya card se kar sakte hain.</p>
+        </div>
+        <div class="c3">
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <h3>Pehle dekhiye, phir lijiye</h3>
+          <p>Shop par aakar saaman khud dekh sakte hain. Quality se santusht hone par hi lijiye.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" style="scroll-margin-top:80px">
+    <div class="wrap visit">
+      <div>
+        <p class="kicker">Visit us</p>
+        <h2>Dukaan ka pata aur samay</h2>
+        <ul class="hrs">
+          <li><span>Monday to Saturday</span><b>9:00 am – 8:30 pm</b></li>
+          <li><span>Sunday</span><b>10:00 am – 7:00 pm</b></li>
+          <li><span>Delivery</span><b>Same day, nearby areas</b></li>
+        </ul>
+        <div class="cta" style="margin-top:24px">
+          <a class="btn" style="background:#1fa855;color:#fff" href="https://wa.me/919696670177?text=Namaste%20Naman%20Furniture%2C%20mujhe%20saaman%20ke%20baare%20me%20poochhna%20hai" target="_blank" rel="noopener">WhatsApp par poochhiye</a>
+        </div>
+      </div>
+
+      <div class="addr">
+        <h3>Naman Furniture And Electronics</h3>
+        <div class="row">
+          <p class="lbl">Address</p>
+          <p class="val">Toofaani Chauraha, Jarwal Road<br>Bahraich, Uttar Pradesh – 271901</p>
+        </div>
+        <div class="row">
+          <p class="lbl">Phone</p>
+          <a class="val" href="tel:+919696670177">+91 96966 70177</a>
+        </div>
+        <div class="row">
+          <p class="lbl">WhatsApp</p>
+          <a class="val" href="https://wa.me/919696670177" target="_blank" rel="noopener">+91 96966 70177</a>
+        </div>
+        <div class="row">
+          <p class="lbl">Delivery</p>
+          <p class="val">Jarwal Road aur aas paas ke gaon, free. Door ke liye charge alag se.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="band">
+        <h2>Saaman pasand aaya? Order bhej dijiye.</h2>
+        <p>Cart me daal kar WhatsApp par bhejiye, ya seedha call karke rate poochh lijiye.</p>
+        <div class="cta">
+          <a class="btn amber" href="https://wa.me/919696670177?text=Namaste%2C%20mujhe%20order%20karna%20hai" target="_blank" rel="noopener">WhatsApp par order</a>
+          <a class="btn white" href="tel:+919696670177">Call +91 96966 70177</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <div class="brand">
+          <span class="mark" style="background:rgba(255,255,255,.1)"><span>N</span></span>
+          <span>
+            <span class="bn" style="color:#fff">Naman</span>
+            <span class="bs" style="color:#d98324">Furniture &amp; Electronics</span>
+          </span>
+        </div>
+        <p style="margin-top:12px;max-width:280px">Ghar ka furniture aur electronics, ek hi dukaan par. Toofaani Chauraha, Jarwal Road.</p>
+      </div>
+      <div>
+        <h4>Products</h4>
+        <ul>
+          <li><a href="#shop">Sofa &amp; Bed</a></li>
+          <li><a href="#shop">Almirah</a></li>
+          <li><a href="#shop">Chairs &amp; Tables</a></li>
+          <li><a href="#shop">Baksa</a></li>
+          <li><a href="#shop">Electronics</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+919696670177">+91 96966 70177</a></li>
+          <li><a href="https://wa.me/919696670177" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li>Toofaani Chauraha, Jarwal Road</li>
+          <li>Bahraich – 271901</li>
+          <li>Open 7 days</li>
+        </ul>
+      </div>
+    </div>
+    <div class="fbot">
+      <span>© 2026 Naman Furniture And Electronics</span>
+      <span>Bahraich, Uttar Pradesh</span>
+    </div>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/919696670177?text=Namaste%20Naman%20Furniture%2C%20mujhe%20saaman%20ke%20baare%20me%20poochhna%20hai" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.3-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.9-4.44 9.9-9.9S17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.39c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.17.25-.64.81-.79.98-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>
+</a>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <button class="ov" type="button" onclick="closeCart()" aria-label="Band karein"></button>
+  <aside class="panel" role="dialog" aria-label="Aapka order">
+    <div class="dhead">
+      <h2>Aapka order</h2>
+      <button class="dclose" type="button" onclick="closeCart()" aria-label="Close">×</button>
+    </div>
+    <div class="items" id="items"></div>
+    <div class="dfoot">
+      <div class="tot"><span>Approx total (starting rate)</span><b id="tot">₹0</b></div>
+      <p class="note">Final rate aur delivery charge WhatsApp par confirm hoga.</p>
+      <a class="wa off" id="wabtn" href="#" target="_blank" rel="noopener">Order WhatsApp par bhejein</a>
+    </div>
+  </aside>
+</div>
+
+<script>
+const PHONE = "919696670177";
+const SHOP = "Naman Furniture And Electronics";
+const BASE = "https://media.base44.com/images/public/6b2d5aafa55c080e25372421/";
+const IMG = {
+  sofa5: BASE + "b18c48005673f4d48d995eaa4c7b53be_generated_image.png",
+  sofaL: BASE + "b3ed44b6ced776719c69b9134ea6128c_generated_image.png",
+  bedDouble: BASE + "df04c35a44d337f84ad111b10a6de5d9_generated_image.png",
+  bedSingle: BASE + "25222cbafe8c5809ee6ddb6d846a107f_generated_image.png",
+  almSingle: BASE + "8ae7fc0e8e31e4bed9ee7168116a1a31_generated_image.png",
+  almSteel2: BASE + "a086c175d7b6ece5998158ce913c63c4_generated_image.png",
+  almSteel3: BASE + "40eafb07c48d585318724446d8e72fce_generated_image.png",
+  almWood: BASE + "49dd7db7bfbef7609b3266ec742e8f89_generated_image.png",
+  chairPlastic: BASE + "77eacf8ebea0cc005414f2c2e9a50fc9_generated_image.png",
+  chairFolding: BASE + "80db29facefd5db460711a600cfcfe83_generated_image.png",
+  stool: BASE + "f5f9af6afc4999e3e59910ea6de15a24_generated_image.png",
+  chairCushion: BASE + "76a95c91959da5fee8ec11aa7ee1a486_generated_image.png",
+  tableSet: BASE + "d48a20ea3d8ee5dbe334ed7d55877ea8_generated_image.png",
+  centreTable: BASE + "72cd601bd5e6417c2625fe699c362728_generated_image.png",
+  dressingTable: BASE + "357ae08621d166dc95362f4f25c2879b_generated_image.png",
+  baksa: BASE + "d1f3bbf24e16fe81cda075e8d5928b0c_generated_image.png",
+  washSemi: BASE + "1d9bf3e1d151a4020c487ee01c6e081b_generated_image.png",
+  washAuto: BASE + "5ab6570e240c0803b2fb9ff699a29305_generated_image.png",
+  tv: BASE + "8f01990c4cb34fcdaa424df7e0a037ab_generated_image.png",
+  fanCeiling: BASE + "a3ed49bcf93c7bbd2c1996ce967763bc_generated_image.png",
+  fanTable: BASE + "aa0c61267ddbb326efe33da382816cd8_generated_image.png",
+  fridge: BASE + "e64d18db4a4fa521f428603167b4c2c2_generated_image.png",
+  cooler: BASE + "aff22e8df3e2879b796e2c9c64f6c66d_generated_image.png",
+  mixer: BASE + "2b2d9f57b875e788739abfbbc4b0cb1b_generated_image.png",
+  geyser: BASE + "8ed9ed8dd0604bfee311a1ba2c315c26_generated_image.png",
+  inverter: BASE + "e2bf57292b0f24be2542c08a5d333369_generated_image.png",
+  charpaiNiwar: BASE + "745828789aabf7e9a602ef83c5cb35b4_generated_image.png",
+  charpaiIron: BASE + "65fa9b005bc1ff8f9374e309d9856f0c_generated_image.png",
+  charpaiFolding: BASE + "9b8107e4dc74573cce854204cc9c7701_generated_image.png",
+  mattCoir: BASE + "f1645c7f1ceda8fc0aa04d75ed3801b5_generated_image.png",
+  mattFoam: BASE + "6ad9fbd94ea618f80107b3111c762d67_generated_image.png",
+  mattSpring: BASE + "4020bea4cde9351840487a72491d7fef_generated_image.png",
+  blanketMink: BASE + "14fef54e9c7d8f10d9700fc7ab0da84b_generated_image.png",
+  blanketWool: BASE + "5882a5773c9a7942eeb18970834abd2c_generated_image.png",
+  comforter: BASE + "840710a55dd831a2b415b105100c6e7c_generated_image.png",
+  pillowFibre: BASE + "c5c3eb85c7b39d3237137bd34b02e643_generated_image.png",
+  pillowMemory: BASE + "8ae662b30ecdc96c125f6e63d8e7cffc_generated_image.png"
+};
+
+const P = [
+  { id:"sofa-5", n:"Wooden Sofa Set, 5 seater", c:"Sofa", d:"Teak finish, cushions included", from:12000, to:28000, img:IMG.sofa5, t:"sofa sowa couch set" },
+  { id:"sofa-l", n:"L-Shape Sofa", c:"Sofa", d:"Fabric cover, corner design", from:20000, to:35000, img:IMG.sofaL, t:"sofa sowa couch corner l shape" },
+  { id:"bed-double", n:"Double Bed with Storage", c:"Bed", d:"Box storage, 6x5 feet", from:14000, to:25000, img:IMG.bedDouble, t:"bed palang double storage box" },
+  { id:"bed-single", n:"Single Bed", c:"Bed", d:"Wooden frame, 6x3 feet", from:8000, to:14000, img:IMG.bedSingle, t:"bed palang single" },
+  { id:"almirah-single", n:"Almirah, single door", c:"Almirah", d:"Chhota size, ghar ke liye", from:3000, to:6000, img:IMG.almSingle, t:"almirah almari cupboard chhota single door" },
+  { id:"almirah-steel-2", n:"Steel Almirah, 2 door", c:"Almirah", d:"Locker inside, powder coated", from:6000, to:12000, img:IMG.almSteel2, t:"almirah almari cupboard steel" },
+  { id:"almirah-steel-3", n:"Steel Almirah, 3 door", c:"Almirah", d:"Bada size, mirror option", from:12000, to:20000, img:IMG.almSteel3, t:"almirah almari cupboard steel bada" },
+  { id:"almirah-wood", n:"Wooden Almirah", c:"Almirah", d:"Polished finish, 2 door", from:9000, to:18000, img:IMG.almWood, t:"almirah almari cupboard wooden lakdi" },
+  { id:"chair-plastic", n:"Plastic Chair", c:"Chairs", d:"Strong body, stackable", from:400, to:600, img:IMG.chairPlastic, t:"chair kursi plastic" },
+  { id:"chair-folding", n:"Folding Chair", c:"Chairs", d:"Iron frame, easy to carry", from:700, to:1000, img:IMG.chairFolding, t:"chair kursi folding" },
+  { id:"stool-plastic", n:"Plastic Stool", c:"Chairs", d:"Light weight, many colours", from:400, to:500, img:IMG.stool, t:"stool modha plastic" },
+  { id:"chair-cushion", n:"Chair with Cushion", c:"Chairs", d:"Study aur office ke liye", from:1100, to:1500, img:IMG.chairCushion, t:"chair kursi cushion study office" },
+  { id:"table-chair-set", n:"Table + 2 Chair Set", c:"Tables", d:"Table ke saath 2 chair", from:4500, to:null, img:IMG.tableSet, t:"table chair set do chair mez" },
+  { id:"centre-table", n:"Centre Table", c:"Tables", d:"Glass top, wooden base", from:2499, to:null, img:IMG.centreTable, t:"table centre center chai tea table" },
+  { id:"dressing-table", n:"Dressing Table", c:"Tables", d:"Mirror with drawers", from:5999, to:null, img:IMG.dressingTable, t:"dressing table mirror shisha" },
+  { id:"baksa", n:"Steel Baksa (Trunk)", c:"Baksa", d:"Kapde aur keemti saaman ke liye", from:3500, to:7000, img:IMG.baksa, t:"baksa sandook trunk peti box" },
+  { id:"wash-semi", n:"Washing Machine, 7 kg", c:"Electronics", d:"Semi automatic, top load", from:6000, to:12000, img:IMG.washSemi, t:"washing machine kapde dhulai semi automatic" },
+  { id:"wash-auto", n:"Washing Machine, Fully Automatic", c:"Electronics", d:"6.5 kg, top load", from:14000, to:25000, img:IMG.washAuto, t:"washing machine kapde dhulai fully automatic" },
+  { id:"tv-32", n:"LED TV, 32 inch", c:"Electronics", d:"HD ready, 1 saal warranty", from:13999, to:null, img:IMG.tv, t:"tv television led screen" },
+  { id:"tv-43", n:"LED TV, 43 inch Smart", c:"Electronics", d:"Smart TV, WiFi, apps", from:22999, to:null, img:IMG.tv, t:"tv television led smart screen wifi" },
+  { id:"fan-ceiling", n:"Ceiling Fan", c:"Electronics", d:"High speed, copper motor", from:1599, to:null, img:IMG.fanCeiling, t:"fan pankha ceiling chhat" },
+  { id:"fan-table", n:"Table Fan", c:"Electronics", d:"3 speed, strong air", from:1399, to:null, img:IMG.fanTable, t:"fan pankha table" },
+  { id:"fridge-180", n:"Refrigerator, 180 L", c:"Electronics", d:"Single door, 4 star", from:15999, to:null, img:IMG.fridge, t:"fridge refrigerator freeze" },
+  { id:"cooler", n:"Air Cooler", c:"Electronics", d:"Bada tank, honeycomb pad", from:6999, to:null, img:IMG.cooler, t:"cooler air cooler thanda" },
+  { id:"mixer", n:"Mixer Grinder", c:"Electronics", d:"750 watt, 3 jar", from:2499, to:null, img:IMG.mixer, t:"mixer grinder mixi juicer" },
+  { id:"geyser-15", n:"Geyser, 15 L", c:"Electronics", d:"Auto cut off, 5 star", from:5999, to:null, img:IMG.geyser, t:"geyser garam pani heater" },
+  { id:"inverter", n:"Inverter with Battery", c:"Electronics", d:"Ghar ke liye backup", from:18999, to:null, img:IMG.inverter, t:"inverter battery backup bijli" },
+  { id:"charpai-niwar", n:"Niwar Charpai", c:"Charpai", d:"Wooden frame, niwar bunai", from:2499, to:null, img:IMG.charpaiNiwar, t:"charpai khatiya khat niwar" },
+  { id:"charpai-iron", n:"Iron Charpai", c:"Charpai", d:"Mazboot iron pipe frame", from:3499, to:null, img:IMG.charpaiIron, t:"charpai khatiya khat iron loha" },
+  { id:"charpai-folding", n:"Folding Charpai", c:"Charpai", d:"Aasani se fold ho jaati hai", from:2899, to:null, img:IMG.charpaiFolding, t:"charpai khatiya khat folding" },
+  { id:"mattress-coir", n:"Coir Mattress, 4x6", c:"Mattresses", d:"Firm support, 4 inch", from:2999, to:null, img:IMG.mattCoir, t:"mattress gadda gadde coir" },
+  { id:"mattress-foam", n:"Foam Mattress, 5 inch", c:"Mattresses", d:"Soft foam, cotton cover", from:3999, to:null, img:IMG.mattFoam, t:"mattress gadda gadde foam" },
+  { id:"mattress-spring", n:"Spring Mattress, Queen", c:"Mattresses", d:"Bonnell spring, 6 inch", from:7999, to:null, img:IMG.mattSpring, t:"mattress gadda gadde spring" },
+  { id:"blanket-mink", n:"Mink Blanket, Double", c:"Blanket", d:"Garam, double bed size", from:1299, to:null, img:IMG.blanketMink, t:"blanket kambal mink garam" },
+  { id:"blanket-woolen", n:"Woolen Blanket", c:"Blanket", d:"Sardi ke liye bhaari kambal", from:999, to:null, img:IMG.blanketWool, t:"blanket kambal woolen sardi" },
+  { id:"comforter-double", n:"Comforter, Double", c:"Blanket", d:"Light weight, winter use", from:1799, to:null, img:IMG.comforter, t:"comforter rajai quilt blanket kambal" },
+  { id:"pillow-fibre", n:"Fibre Pillow, pair", c:"Pillow", d:"2 pillows ka set", from:499, to:null, img:IMG.pillowFibre, t:"pillow takiya fibre" },
+  { id:"pillow-memory", n:"Memory Foam Pillow", c:"Pillow", d:"Neck support ke liye", from:899, to:null, img:IMG.pillowMemory, t:"pillow takiya memory foam" }
+];
+
+const CATS = ["All","Sofa","Bed","Almirah","Chairs","Tables","Baksa","Electronics","Charpai","Mattresses","Blanket","Pillow"];
+const MAP = {};
+P.forEach(function (p) { MAP[p.id] = p; });
+
+let cat = "All";
+let cart = {};
+
+function inr(n) {
+  var s = String(Math.round(n || 0));
+  var last3 = s.slice(-3);
+  var rest = s.slice(0, -3);
+  return "₹" + (rest ? rest.replace(/\B(?=(\d{2})+(?!\d))/g, ",") + "," + last3 : last3);
+}
+function price(p) {
+  return p.to && p.to !== p.from ? inr(p.from) + " – " + inr(p.to) : inr(p.from);
+}
+function wa(text) {
+  return "https://wa.me/" + PHONE + (text ? "?text=" + encodeURIComponent(text) : "");
+}
+function matches(p, q) {
+  if (!q) return true;
+  var hay = (p.n + " " + p.c + " " + p.d + " " + p.t).toLowerCase();
+  return q.split(/\s+/).every(function (w) { return hay.indexOf(w) > -1; });
+}
+
+function drawChips() {
+  document.getElementById("chips").innerHTML = CATS.map(function (c) {
+    return '<button type="button" class="chip' + (c === cat ? " on" : "") + '" onclick="setCat(\'' + c + '\')">' + c + "</button>";
+  }).join("");
+}
+function setCat(c) { cat = c; drawChips(); render(); }
+
+function render() {
+  var q = (document.getElementById("q").value || "").toLowerCase().trim();
+  var list = P.filter(function (p) {
+    return (cat === "All" || p.c === cat) && matches(p, q);
+  });
+
+  document.getElementById("none").className = "none" + (list.length ? "" : " on");
+  document.getElementById("nonewa").href = wa("Namaste " + SHOP + ", mujhe ye saaman chahiye: " + q);
+
+  document.getElementById("grid").innerHTML = list.map(function (p) {
+    return '<article class="card">' +
+      '<figure><img src="' + p.img + '" alt="' + p.n + '" loading="lazy" width="600" height="400">' +
+      '<span class="cat">' + p.c + "</span></figure>" +
+      '<div class="body">' +
+        "<h3>" + p.n + "</h3>" +
+        '<p class="d">' + p.d + "</p>" +
+        '<div class="pr">' + price(p) + "</div>" +
+        '<button class="add" type="button" onclick="add(\'' + p.id + '\')">+ Cart me daalein</button>' +
+      "</div></article>";
+  }).join("");
+}
+
+function add(id) {
+  cart[id] = (cart[id] || 0) + 1;
+  syncCount();
+  openCart();
+}
+function setQty(id, d) {
+  cart[id] = (cart[id] || 0) + d;
+  if (cart[id] < 1) delete cart[id];
+  syncCount();
+  drawCart();
+}
+function removeItem(id) {
+  delete cart[id];
+  syncCount();
+  drawCart();
+}
+function syncCount() {
+  var n = 0;
+  for (var k in cart) n += cart[k];
+  var el = document.getElementById("cnt");
+  el.textContent = n;
+  el.className = "cnt" + (n ? " on" : "");
+}
+function total() {
+  var t = 0;
+  for (var k in cart) t += MAP[k].from * cart[k];
+  return t;
+}
+function drawCart() {
+  var keys = Object.keys(cart);
+  var box = document.getElementById("items");
+  if (!keys.length) {
+    box.innerHTML = '<div class="empty">Cart abhi khaali hai.<br>Saaman select karke yahan daaliye.</div>';
+  } else {
+    box.innerHTML = keys.map(function (k) {
+      var p = MAP[k];
+      return '<div class="it">' +
+        '<img src="' + p.img + '" alt="' + p.n + '" width="48" height="48">' +
+        '<div class="nm"><b>' + p.n + "</b><span>" + price(p) + " × " + cart[k] + " nag</span>" +
+        '<button class="rm" type="button" onclick="removeItem(\'' + k + '\')">Hataayein</button></div>' +
+        '<div class="qty"><button type="button" aria-label="Kam karein" onclick="setQty(\'' + k + '\',-1)">−</button>' +
+        "<b>" + cart[k] + "</b>" +
+        '<button type="button" aria-label="Badhaayein" onclick="setQty(\'' + k + '\',1)">+</button></div>' +
+      "</div>";
+    }).join("");
+  }
+  document.getElementById("tot").textContent = inr(total());
+
+  var btn = document.getElementById("wabtn");
+  if (!keys.length) {
+    btn.className = "wa off";
+    btn.href = "#";
+    return;
+  }
+  btn.className = "wa";
+  btn.href = wa(message(keys));
+}
+function message(keys) {
+  var lines = keys.map(function (k, i) {
+    return (i + 1) + ". " + MAP[k].n + " - " + cart[k] + " nag - " + price(MAP[k]);
+  });
+  return "Namaste " + SHOP + ",\n\nMujhe ye saaman chahiye:\n\n" + lines.join("\n") +
+    "\n\nApprox total (starting rate): " + inr(total()) +
+    "\n\nKripya final rate aur delivery ki jaankari dijiye.\n\nMera naam: \nPata: ";
+}
+
+function openCart() {
+  drawCart();
+  document.getElementById("drawer").className = "drawer on";
+  document.getElementById("drawer").setAttribute("aria-hidden", "false");
+  document.body.style.overflow = "hidden";
+}
+function closeCart() {
+  document.getElementById("drawer").className = "drawer";
+  document.getElementById("drawer").setAttribute("aria-hidden", "true");
+  document.body.style.overflow = "";
+}
+function toggleMenu() {
+  var m = document.getElementById("mnav");
+  var open = m.className.indexOf("on") > -1;
+  m.className = "mnav" + (open ? "" : " on");
+  document.getElementById("burger").setAttribute("aria-expanded", open ? "false" : "true");
+}
+
+document.addEventListener("keydown", function (e) {
+  if (e.key === "Escape") closeCart();
+});
+
+drawChips();
+render();
+syncCount();
+</script>
+</body>
+</html>
